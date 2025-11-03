@@ -1,0 +1,10 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+/* space for navbar*/
+body { padding-top: 72px; }          
+@media (max-width: 991.98px) {
+  body { padding-top: 90px; }  
+}
+
+section {scroll-margin-top:90px;}
+html {scroll-behavior: smooth;}
